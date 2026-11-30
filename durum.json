@@ -12,9 +12,7 @@
     "ENTRA",
     "FRIGO",
     "ONCSM",
-    "PGSUS",
     "PKART",
-    "TAVHL",
     "THYAO",
     "VEYAS"
   ],
@@ -636,7 +634,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1703624,
+  "kap_son": 1703642,
   "tk_gonderilen": {
     "tarih": "2026-11-30",
     "kodlar": []
