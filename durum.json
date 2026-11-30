@@ -2,10 +2,10 @@
   "al": [
     "AKSA",
     "ALARK",
+    "ARFYE",
     "BAHKM",
     "BIOEN",
     "BSOKE",
-    "CCOLA",
     "EGEGY",
     "ENERY",
     "ENTRA",
@@ -14,7 +14,8 @@
     "PKART",
     "QUICK",
     "TAVHL",
-    "THYAO"
+    "THYAO",
+    "TOASO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -634,7 +635,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1703794,
+  "kap_son": 1703811,
   "tk_gonderilen": {
     "tarih": "2026-11-30",
     "kodlar": []
