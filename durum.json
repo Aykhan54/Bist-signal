@@ -12,11 +12,11 @@
     "ENTRA",
     "FRIGO",
     "ONCSM",
-    "PGSUS",
     "PKART",
     "QUICK",
     "TAVHL",
-    "THYAO"
+    "THYAO",
+    "TOASO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -311,7 +311,7 @@
     "TKNKA": "SAT",
     "TMPOL": "SAT",
     "TNZTP": "SAT",
-    "TOASO": "SAT",
+    "TOASO": "AL",
     "TRALT": "SAT",
     "TRENJ": "SAT",
     "TRGYO": "SAT",
@@ -391,6 +391,11 @@
     "SELEC": {
       "sinyal": "SAT",
       "onceki": "AL",
+      "tarih": "2026-11-30"
+    },
+    "TOASO": {
+      "sinyal": "AL",
+      "onceki": "SAT",
       "tarih": "2026-11-30"
     }
   },
@@ -657,7 +662,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1703874,
+  "kap_son": 1703915,
   "tk_gonderilen": {
     "tarih": "2026-11-30",
     "kodlar": []
