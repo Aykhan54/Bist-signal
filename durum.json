@@ -21,7 +21,6 @@
     "ONCSM",
     "PGSUS",
     "PKART",
-    "QUICK",
     "SAYAS",
     "TAVHL",
     "THYAO",
@@ -645,7 +644,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1703554,
+  "kap_son": 1703568,
   "tk_gonderilen": {
     "tarih": "2026-11-30",
     "kodlar": []
