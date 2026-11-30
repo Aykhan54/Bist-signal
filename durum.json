@@ -13,6 +13,7 @@
     "FRIGO",
     "ONCSM",
     "PKART",
+    "TAVHL",
     "THYAO",
     "VEYAS"
   ],
@@ -634,7 +635,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1703642,
+  "kap_son": 1703675,
   "tk_gonderilen": {
     "tarih": "2026-11-30",
     "kodlar": []
