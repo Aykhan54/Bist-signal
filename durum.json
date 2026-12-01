@@ -9,6 +9,7 @@
     "ENKAI",
     "ENTRA",
     "FRIGO",
+    "HKTM",
     "INFO",
     "KBORU",
     "KCAER",
@@ -357,7 +358,7 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-11-30",
+  "ozet_tarih": "2026-12-01",
   "hafta_tarih": "2026-11-27",
   "karar_kirilim_g": [
     "067cadbbe044ae48",
@@ -372,38 +373,7 @@
     "bf66dd174394122b"
   ],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "BLUME": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-01"
-    },
-    "BRSAN": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-01"
-    },
-    "CCOLA": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-01"
-    },
-    "ENKAI": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-01"
-    },
-    "INFO": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-01"
-    },
-    "KBORU": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-01"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -417,7 +387,7 @@
     "AKFIS": "AL",
     "AKFYE": "SAT",
     "AKGRT": "SAT",
-    "AKSA": "SAT",
+    "AKSA": "AL",
     "AKSEN": "SAT",
     "AKSUE": "SAT",
     "ALARK": "SAT",
@@ -460,7 +430,7 @@
     "BVSAN": "SAT",
     "CANTE": "SAT",
     "CATES": "SAT",
-    "CCOLA": "SAT",
+    "CCOLA": "AL",
     "CELHA": "AL",
     "CEMZY": "SAT",
     "CGCAM": "SAT",
@@ -667,22 +637,27 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1704817,
+  "kap_son": 1704834,
   "tk_gonderilen": {
     "tarih": "2026-12-01",
     "kodlar": []
   },
   "mom_ay": {
-    "ay": "2026-11",
+    "ay": "2026-12",
     "kodlar": [
-      "TKFEN",
-      "AHGAZ",
       "ENERY",
+      "AHGAZ",
       "TUPRS",
+      "TKFEN",
       "BRSAN",
+      "TAVHL",
+      "GARAN",
+      "CCOLA",
+      "ALARK",
       "RYSAS",
-      "GLYHO",
-      "ENJSA"
+      "AKSA",
+      "ENTRA",
+      "THYAO"
     ]
   },
   "gunici": {
