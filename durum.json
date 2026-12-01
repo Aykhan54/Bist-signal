@@ -1,5 +1,6 @@
 {
   "al": [
+    "AKFIS",
     "AKSA",
     "ALARK",
     "BAHKM",
@@ -7,18 +8,17 @@
     "BRSAN",
     "CCOLA",
     "CITAS",
+    "EGEGY",
     "ENKAI",
     "ENTRA",
     "FRIGO",
-    "HKTM",
     "INFO",
     "KBORU",
     "KCAER",
     "PGSUS",
     "QUICK",
     "TAVHL",
-    "THYAO",
-    "VEYAS"
+    "THYAO"
   ],
   "son": {
     "A1CAP": "SAT",
