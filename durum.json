@@ -7,13 +7,14 @@
     "BRSAN",
     "CCOLA",
     "CITAS",
-    "EGEGY",
     "ENKAI",
     "ENTRA",
     "FRIGO",
     "HKTM",
     "INFO",
     "KBORU",
+    "KCAER",
+    "KLSER",
     "PGSUS",
     "QUICK",
     "TAVHL",
@@ -638,7 +639,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1704462,
+  "kap_son": 1704467,
   "tk_gonderilen": {
     "tarih": "2026-12-01",
     "kodlar": []
