@@ -8,12 +8,12 @@
     "CCOLA",
     "CITAS",
     "ENKAI",
+    "ENTRA",
     "FRIGO",
+    "HKTM",
     "INFO",
     "KCAER",
     "ONCSM",
-    "PGSUS",
-    "PKART",
     "TAVHL",
     "THYAO",
     "VEYAS"
@@ -682,7 +682,9 @@
   },
   "gunici": {
     "tarih": "2026-12-01",
-    "g": []
+    "g": [
+      "24fe2400773e766b"
+    ]
   },
   "sabah_tarih": "2026-12-01"
 }
