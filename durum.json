@@ -1,6 +1,5 @@
 {
   "al": [
-    "AKFIS",
     "AKSA",
     "ALARK",
     "BAHKM",
@@ -9,10 +8,10 @@
     "CCOLA",
     "CITAS",
     "ENKAI",
-    "ENTRA",
     "FRIGO",
     "INFO",
     "KCAER",
+    "ONCSM",
     "PGSUS",
     "TAVHL",
     "THYAO",
@@ -636,7 +635,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1704585,
+  "kap_son": 1704649,
   "tk_gonderilen": {
     "tarih": "2026-12-01",
     "kodlar": []
