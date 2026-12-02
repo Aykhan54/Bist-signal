@@ -1,6 +1,7 @@
 {
   "al": [
     "AHGAZ",
+    "ALARK",
     "BAHKM",
     "BIOEN",
     "BRSAN",
@@ -11,6 +12,7 @@
     "INFO",
     "KATMR",
     "TAVHL",
+    "THYAO",
     "VEYAS"
   ],
   "son": {
@@ -631,7 +633,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1705393,
+  "kap_son": 1705421,
   "tk_gonderilen": {
     "tarih": "2026-12-02",
     "kodlar": []
