@@ -1,6 +1,8 @@
 {
   "al": [
     "AHGAZ",
+    "AKENR",
+    "ALARK",
     "BAHKM",
     "BIOEN",
     "BRSAN",
@@ -8,7 +10,6 @@
     "ENKAI",
     "FRIGO",
     "HKTM",
-    "INFO",
     "TAVHL",
     "VEYAS"
   ],
@@ -23,7 +24,7 @@
     "AHGAZ": "AL",
     "AKBNK": "SAT",
     "AKCNS": "SAT",
-    "AKENR": "SAT",
+    "AKENR": "AL",
     "AKFIS": "SAT",
     "AKFYE": "SAT",
     "AKGRT": "SAT",
@@ -368,6 +369,11 @@
   "alarm_tetik": [],
   "on_sinyal": {
     "AHGAZ": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-02"
+    },
+    "AKENR": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-02"
