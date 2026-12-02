@@ -2,6 +2,7 @@
   "al": [
     "AHGAZ",
     "BAHKM",
+    "BIOEN",
     "BRSAN",
     "CITAS",
     "ENKAI",
@@ -9,9 +10,8 @@
     "HKTM",
     "INFO",
     "KATMR",
-    "KCAER",
-    "PENTA",
-    "TAVHL"
+    "TAVHL",
+    "VEYAS"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -631,7 +631,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1705278,
+  "kap_son": 1705393,
   "tk_gonderilen": {
     "tarih": "2026-12-02",
     "kodlar": []
