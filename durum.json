@@ -1,6 +1,5 @@
 {
   "al": [
-    "AHGAZ",
     "AKSA",
     "ALARK",
     "BAHKM",
@@ -16,11 +15,9 @@
     "KBORU",
     "KCAER",
     "METRO",
-    "PENTA",
     "TAVHL",
     "THYAO",
-    "TUPRS",
-    "YEOTK"
+    "TUPRS"
   ],
   "son": {
     "A1CAP": "SAT",
