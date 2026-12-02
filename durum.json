@@ -11,10 +11,16 @@
     "ENTRA",
     "FRIGO",
     "FROTO",
-    "HKTM",
     "INFO",
+    "KATMR",
     "KCAER",
-    "TAVHL"
+    "METRO",
+    "MOPAS",
+    "PENTA",
+    "TAVHL",
+    "THYAO",
+    "VEYAS",
+    "YEOTK"
   ],
   "son": {
     "A1CAP": "SAT",
