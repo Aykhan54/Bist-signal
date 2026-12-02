@@ -1,7 +1,6 @@
 {
   "al": [
     "AHGAZ",
-    "AKSA",
     "ALARK",
     "BAHKM",
     "BRSAN",
@@ -10,6 +9,7 @@
     "FRIGO",
     "FROTO",
     "HDFGS",
+    "INFO",
     "KATMR",
     "KCAER",
     "TAVHL"
@@ -632,7 +632,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1705150,
+  "kap_son": 1705166,
   "tk_gonderilen": {
     "tarih": "2026-12-02",
     "kodlar": []
@@ -657,7 +657,10 @@
   },
   "gunici": {
     "tarih": "2026-12-02",
-    "g": []
+    "g": [
+      "659505d0958635ab",
+      "cb5e88535939f3f5"
+    ]
   },
   "sabah_tarih": "2026-12-02"
 }
