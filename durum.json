@@ -1,6 +1,7 @@
 {
   "al": [
     "AHGAZ",
+    "ALARK",
     "BAHKM",
     "BIOEN",
     "BRSAN",
@@ -9,10 +10,12 @@
     "FRIGO",
     "FROTO",
     "HDFGS",
+    "HKTM",
     "INFO",
     "KATMR",
     "KCAER",
-    "TAVHL"
+    "TAVHL",
+    "THYAO"
   ],
   "son": {
     "A1CAP": "SAT",
