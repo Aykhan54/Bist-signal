@@ -1,9 +1,7 @@
 {
   "al": [
     "AHGAZ",
-    "AKFIS",
     "BAHKM",
-    "BIOEN",
     "BRSAN",
     "CITAS",
     "ENKAI",
@@ -14,8 +12,7 @@
     "INFO",
     "KATMR",
     "KCAER",
-    "TAVHL",
-    "THYAO"
+    "TAVHL"
   ],
   "son": {
     "A1CAP": "SAT",
