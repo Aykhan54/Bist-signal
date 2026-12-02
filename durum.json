@@ -20,7 +20,7 @@
     "AEFES": "SAT",
     "AGHOL": "SAT",
     "AGROT": "SAT",
-    "AHGAZ": "SAT",
+    "AHGAZ": "AL",
     "AKBNK": "SAT",
     "AKCNS": "SAT",
     "AKENR": "SAT",
@@ -244,7 +244,7 @@
     "ONCSM": "AL",
     "ONRYT": "SAT",
     "ORGE": "SAT",
-    "ORZAX": "AL",
+    "ORZAX": "SAT",
     "OTKAR": "SAT",
     "OYAKC": "SAT",
     "OZATD": "SAT",
@@ -366,7 +366,18 @@
     "bf66dd174394122b"
   ],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "AHGAZ": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-02"
+    },
+    "ORZAX": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-02"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -630,7 +641,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1705487,
+  "kap_son": 1705538,
   "tk_gonderilen": {
     "tarih": "2026-12-02",
     "kodlar": []
