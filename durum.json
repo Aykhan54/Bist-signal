@@ -1,6 +1,5 @@
 {
   "al": [
-    "AKENR",
     "AKFIS",
     "ALARK",
     "BAHKM",
@@ -659,7 +658,9 @@
   },
   "gunici": {
     "tarih": "2026-12-03",
-    "g": []
+    "g": [
+      "cccb25c409a7f92b"
+    ]
   },
   "sabah_tarih": "2026-12-03"
 }
