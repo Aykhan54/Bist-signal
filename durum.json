@@ -633,7 +633,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706008,
+  "kap_son": 1706062,
   "tk_gonderilen": {
     "tarih": "2026-12-03",
     "kodlar": []
@@ -659,6 +659,9 @@
   "gunici": {
     "tarih": "2026-12-03",
     "g": [
+      "3af2d79768b1e238",
+      "544ae0bb0bb7b510",
+      "c164a24dd018fc69",
       "cccb25c409a7f92b"
     ]
   },
