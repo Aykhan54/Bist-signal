@@ -11,8 +11,8 @@
     "FRIGO",
     "HKTM",
     "PGSUS",
+    "SEGMN",
     "TAVHL",
-    "THYAO",
     "VEYAS"
   ],
   "son": {
@@ -633,7 +633,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706113,
+  "kap_son": 1706137,
   "tk_gonderilen": {
     "tarih": "2026-12-03",
     "kodlar": []
