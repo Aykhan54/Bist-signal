@@ -12,8 +12,7 @@
     "HKTM",
     "PGSUS",
     "SEGMN",
-    "TAVHL",
-    "VEYAS"
+    "TAVHL"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -633,7 +632,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706137,
+  "kap_son": 1706154,
   "tk_gonderilen": {
     "tarih": "2026-12-03",
     "kodlar": []
