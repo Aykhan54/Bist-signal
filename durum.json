@@ -9,7 +9,6 @@
     "ENKAI",
     "FRIGO",
     "HKTM",
-    "TAVHL",
     "VEYAS"
   ],
   "son": {
@@ -630,9 +629,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1705648,
+  "kap_son": 1705768,
   "tk_gonderilen": {
-    "tarih": "2026-12-02",
+    "tarih": "2026-12-03",
     "kodlar": []
   },
   "mom_ay": {
@@ -654,11 +653,8 @@
     ]
   },
   "gunici": {
-    "tarih": "2026-12-02",
-    "g": [
-      "659505d0958635ab",
-      "cb5e88535939f3f5"
-    ]
+    "tarih": "2026-12-03",
+    "g": []
   },
-  "sabah_tarih": "2026-12-02"
+  "sabah_tarih": "2026-12-03"
 }
