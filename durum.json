@@ -8,14 +8,12 @@
     "CCOLA",
     "CITAS",
     "ENERY",
-    "ENKAI",
     "ENTRA",
     "FRIGO",
     "HKTM",
-    "KLSER",
-    "KTLEV",
-    "METRO",
+    "MOBTL",
     "PGSUS",
+    "SEGMN",
     "TAVHL",
     "THYAO"
   ],
@@ -637,7 +635,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1705799,
+  "kap_son": 1705836,
   "tk_gonderilen": {
     "tarih": "2026-12-03",
     "kodlar": []
