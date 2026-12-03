@@ -1,15 +1,21 @@
 {
   "al": [
-    "AHGAZ",
     "AKENR",
+    "AKFIS",
+    "ALARK",
     "BAHKM",
     "BLUME",
     "BRSAN",
+    "CCOLA",
     "CITAS",
+    "ENERY",
     "ENKAI",
+    "ENTRA",
     "FRIGO",
     "HKTM",
-    "VEYAS"
+    "PGSUS",
+    "TAVHL",
+    "THYAO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -629,7 +635,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1705768,
+  "kap_son": 1705799,
   "tk_gonderilen": {
     "tarih": "2026-12-03",
     "kodlar": []
