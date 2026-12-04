@@ -3,16 +3,13 @@
     "AKFIS",
     "ALARK",
     "BAHKM",
-    "BRSAN",
     "CCOLA",
     "CITAS",
-    "EGEGY",
     "ENERY",
+    "ENKAI",
     "ENTRA",
     "FRIGO",
-    "HKTM",
-    "PGSUS",
-    "THYAO"
+    "PGSUS"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -632,7 +629,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706471,
+  "kap_son": 1706494,
   "tk_gonderilen": {
     "tarih": "2026-12-04",
     "kodlar": []
