@@ -3,13 +3,13 @@
     "AHGAZ",
     "AKENR",
     "ALARK",
-    "ARFYE",
     "BAHKM",
     "BRSAN",
     "CCOLA",
     "ENERY",
     "ENKAI",
     "FRIGO",
+    "HKTM",
     "METRO",
     "QUICK"
   ],
@@ -631,7 +631,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706778,
+  "kap_son": 1706791,
   "tk_gonderilen": {
     "tarih": "2026-12-04",
     "kodlar": []
