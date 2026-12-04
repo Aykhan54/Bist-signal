@@ -6,10 +6,12 @@
     "BAHKM",
     "BRSAN",
     "CCOLA",
+    "CITAS",
     "ENERY",
     "ENKAI",
     "FRIGO",
     "METRO",
+    "PGSUS",
     "QUICK",
     "THYAO"
   ],
@@ -631,7 +633,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706807,
+  "kap_son": 1706826,
   "tk_gonderilen": {
     "tarih": "2026-12-04",
     "kodlar": []
