@@ -3,13 +3,13 @@
     "AHGAZ",
     "AKFIS",
     "ALARK",
+    "ARFYE",
     "BAHKM",
     "CCOLA",
     "ENERY",
     "HKTM",
     "PKART",
-    "QUICK",
-    "TOASO"
+    "QUICK"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -188,7 +188,7 @@
     "KATMR": "SAT",
     "KAYSE": "SAT",
     "KBORU": "SAT",
-    "KCAER": "AL",
+    "KCAER": "SAT",
     "KCHOL": "SAT",
     "KGYO": "SAT",
     "KLKIM": "SAT",
@@ -372,6 +372,11 @@
       "tarih": "2026-12-07"
     },
     "KBORU": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-07"
+    },
+    "KCAER": {
       "sinyal": "SAT",
       "onceki": "AL",
       "tarih": "2026-12-07"
@@ -650,7 +655,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1707811,
+  "kap_son": 1707856,
   "tk_gonderilen": {
     "tarih": "2026-12-07",
     "kodlar": []
@@ -681,6 +686,7 @@
       "22c619e27d281d59",
       "27439477abcd0feb",
       "59559e0403e4cbe4",
+      "5c26b216f864f1d0",
       "897f6a6910c1417d",
       "9a0c2c1790ac5078",
       "b0238391b84151a4"
