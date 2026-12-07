@@ -6,10 +6,11 @@
     "ARFYE",
     "BAHKM",
     "CCOLA",
+    "CELHA",
     "ENERY",
     "HKTM",
-    "PKART",
-    "QUICK"
+    "QUICK",
+    "TOASO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -66,7 +67,7 @@
     "BIOEN": "SAT",
     "BJKAS": "SAT",
     "BKRGY": "SAT",
-    "BLUME": "AL",
+    "BLUME": "SAT",
     "BMSTL": "SAT",
     "BOBET": "SAT",
     "BORLS": "SAT",
@@ -371,6 +372,11 @@
       "onceki": "AL",
       "tarih": "2026-12-07"
     },
+    "BLUME": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-07"
+    },
     "CGCAM": {
       "sinyal": "SAT",
       "onceki": "AL",
@@ -660,7 +666,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1707856,
+  "kap_son": 1708021,
   "tk_gonderilen": {
     "tarih": "2026-12-07",
     "kodlar": []
