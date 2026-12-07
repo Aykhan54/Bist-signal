@@ -3,6 +3,7 @@
     "AHGAZ",
     "AKFIS",
     "ALARK",
+    "ARFYE",
     "BAHKM",
     "BRSAN",
     "CCOLA",
@@ -11,7 +12,6 @@
     "METRO",
     "PKART",
     "QUICK",
-    "TOASO",
     "VEYAS"
   ],
   "son": {
@@ -658,9 +658,12 @@
   "gunici": {
     "tarih": "2026-12-07",
     "g": [
+      "0a8af1612dd12e34",
       "0da5ee81cf2372f4",
+      "22c619e27d281d59",
       "27439477abcd0feb",
-      "9a0c2c1790ac5078"
+      "9a0c2c1790ac5078",
+      "b0238391b84151a4"
     ]
   },
   "sabah_tarih": "2026-12-07"
