@@ -4,14 +4,14 @@
     "AKFIS",
     "ALARK",
     "BAHKM",
-    "BLUME",
     "BRSAN",
     "CCOLA",
     "CELHA",
     "ENERY",
-    "ENKAI",
     "HKTM",
     "METRO",
+    "PKART",
+    "TOASO",
     "VEYAS"
   ],
   "son": {
@@ -632,7 +632,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1707113,
+  "kap_son": 1707143,
   "tk_gonderilen": {
     "tarih": "2026-12-07",
     "kodlar": []
@@ -657,7 +657,11 @@
   },
   "gunici": {
     "tarih": "2026-12-07",
-    "g": []
+    "g": [
+      "0da5ee81cf2372f4",
+      "27439477abcd0feb",
+      "9a0c2c1790ac5078"
+    ]
   },
   "sabah_tarih": "2026-12-07"
 }
