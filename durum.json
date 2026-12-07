@@ -9,8 +9,7 @@
     "CELHA",
     "ENERY",
     "HKTM",
-    "QUICK",
-    "TOASO"
+    "QUICK"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -85,7 +84,7 @@
     "CCOLA": "AL",
     "CELHA": "AL",
     "CEMZY": "SAT",
-    "CGCAM": "SAT",
+    "CGCAM": "AL",
     "CIMSA": "SAT",
     "CITAS": "AL",
     "CRDFA": "SAT",
@@ -258,7 +257,7 @@
     "PENTA": "AL",
     "PETKM": "SAT",
     "PGSUS": "AL",
-    "PKART": "AL",
+    "PKART": "SAT",
     "PRZMA": "SAT",
     "PSGYO": "SAT",
     "QUAGR": "SAT",
@@ -351,11 +350,12 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-04",
+  "ozet_tarih": "2026-12-07",
   "hafta_tarih": "2026-12-04",
   "karar_kirilim_g": [
     "067cadbbe044ae48",
     "1806677e3ae8afae",
+    "266b4d6fc02a7818",
     "41dca80e0e7ffce8",
     "46b56c0b407685e7",
     "55a421687c7d5e52",
@@ -366,43 +366,7 @@
     "bf66dd174394122b"
   ],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "BIOEN": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-07"
-    },
-    "BLUME": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-07"
-    },
-    "CGCAM": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-07"
-    },
-    "KBORU": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-07"
-    },
-    "KCAER": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-07"
-    },
-    "ONCSM": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-07"
-    },
-    "PKART": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-07"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -666,7 +630,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1708021,
+  "kap_son": 1708041,
   "tk_gonderilen": {
     "tarih": "2026-12-07",
     "kodlar": []
