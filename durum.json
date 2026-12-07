@@ -8,8 +8,7 @@
     "CCOLA",
     "ENERY",
     "HKTM",
-    "PKART",
-    "TOASO"
+    "QUICK"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -629,7 +628,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1707346,
+  "kap_son": 1707382,
   "tk_gonderilen": {
     "tarih": "2026-12-07",
     "kodlar": []
@@ -659,6 +658,7 @@
       "0da5ee81cf2372f4",
       "22c619e27d281d59",
       "27439477abcd0feb",
+      "59559e0403e4cbe4",
       "9a0c2c1790ac5078",
       "b0238391b84151a4"
     ]
