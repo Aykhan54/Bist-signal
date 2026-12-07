@@ -6,9 +6,9 @@
     "BAHKM",
     "BRSAN",
     "CCOLA",
-    "CELHA",
     "ENERY",
     "HKTM",
+    "METRO",
     "PKART",
     "TOASO"
   ],
@@ -630,7 +630,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1707342,
+  "kap_son": 1707346,
   "tk_gonderilen": {
     "tarih": "2026-12-07",
     "kodlar": []
