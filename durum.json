@@ -3,13 +3,18 @@
     "AHGAZ",
     "AKFIS",
     "ALARK",
-    "ARFYE",
     "BAHKM",
     "CCOLA",
     "CELHA",
+    "EGEGY",
     "ENERY",
+    "GZNMI",
     "HKTM",
+    "QUAGR",
     "QUICK",
+    "SANFM",
+    "SARAE",
+    "THYAO",
     "TOASO"
   ],
   "son": {
@@ -631,7 +636,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1708131,
+  "kap_son": 1708189,
   "tk_gonderilen": {
     "tarih": "2026-12-08",
     "kodlar": []
