@@ -11,6 +11,7 @@
     "MOBTL",
     "ONCSM",
     "QUAGR",
+    "SARAE",
     "TOASO"
   ],
   "son": {
@@ -632,7 +633,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1708647,
+  "kap_son": 1708687,
   "tk_gonderilen": {
     "tarih": "2026-12-08",
     "kodlar": []
