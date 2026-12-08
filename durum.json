@@ -8,7 +8,6 @@
     "GZNMI",
     "HKTM",
     "MOBTL",
-    "ONCSM",
     "QUAGR",
     "TOASO"
   ],
@@ -662,7 +661,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1708751,
+  "kap_son": 1708776,
   "tk_gonderilen": {
     "tarih": "2026-12-08",
     "kodlar": []
