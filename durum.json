@@ -3,15 +3,14 @@
     "AHGAZ",
     "AKFIS",
     "BAHKM",
-    "CCOLA",
     "CELHA",
     "CITAS",
     "ENERY",
     "FZLGY",
     "GZNMI",
     "HKTM",
-    "MOBTL",
-    "TOASO"
+    "INFO",
+    "MOBTL"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -632,7 +631,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1709022,
+  "kap_son": 1709064,
   "tk_gonderilen": {
     "tarih": "2026-12-09",
     "kodlar": []
