@@ -1,7 +1,6 @@
 {
   "al": [
     "AHGAZ",
-    "ARFYE",
     "BRSAN",
     "CELHA",
     "CITAS",
@@ -11,7 +10,6 @@
     "HKTM",
     "INFO",
     "MOBTL",
-    "SSAAT",
     "VEYAS"
   ],
   "son": {
@@ -654,7 +652,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1709450,
+  "kap_son": 1709469,
   "tk_gonderilen": {
     "tarih": "2026-12-09",
     "kodlar": []
