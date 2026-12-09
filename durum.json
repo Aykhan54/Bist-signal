@@ -1,6 +1,8 @@
 {
   "al": [
     "AHGAZ",
+    "ARFYE",
+    "BLUME",
     "BRSAN",
     "CELHA",
     "CITAS",
@@ -9,6 +11,7 @@
     "HKTM",
     "INFO",
     "MOBTL",
+    "QUICK",
     "VEYAS"
   ],
   "son": {
@@ -66,7 +69,7 @@
     "BIOEN": "SAT",
     "BJKAS": "SAT",
     "BKRGY": "SAT",
-    "BLUME": "SAT",
+    "BLUME": "AL",
     "BMSTL": "SAT",
     "BOBET": "SAT",
     "BORLS": "SAT",
@@ -286,7 +289,7 @@
     "SNGYO": "SAT",
     "SOHOE": "SAT",
     "SOKM": "SAT",
-    "SSAAT": "AL",
+    "SSAAT": "SAT",
     "SUNTK": "SAT",
     "SURGY": "SAT",
     "SVGYO": "SAT",
@@ -350,7 +353,7 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-08",
+  "ozet_tarih": "2026-12-09",
   "hafta_tarih": "2026-12-04",
   "karar_kirilim_g": [
     "067cadbbe044ae48",
@@ -366,28 +369,7 @@
     "bf66dd174394122b"
   ],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "FZLGY": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-09"
-    },
-    "KLSER": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-09"
-    },
-    "PENTA": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-09"
-    },
-    "SSAAT": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-09"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -565,7 +547,7 @@
     "MAVI": "SAT",
     "MEGMT": "SAT",
     "MERCN": "SAT",
-    "METRO": "AL",
+    "METRO": "SAT",
     "MGROS": "SAT",
     "MIATK": "SAT",
     "MOBTL": "SAT",
@@ -651,7 +633,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1709508,
+  "kap_son": 1709524,
   "tk_gonderilen": {
     "tarih": "2026-12-09",
     "kodlar": []
