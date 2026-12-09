@@ -4,12 +4,13 @@
     "AKFIS",
     "BAHKM",
     "CCOLA",
+    "CELHA",
     "CITAS",
     "ENERY",
+    "FZLGY",
     "GZNMI",
     "HKTM",
     "MOBTL",
-    "QUAGR",
     "TOASO"
   ],
   "son": {
@@ -656,7 +657,9 @@
   },
   "gunici": {
     "tarih": "2026-12-09",
-    "g": []
+    "g": [
+      "5c26b216f864f1d0"
+    ]
   },
   "sabah_tarih": "2026-12-09"
 }
