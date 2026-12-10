@@ -2,6 +2,7 @@
   "al": [
     "AHGAZ",
     "ARFYE",
+    "BLUME",
     "CELHA",
     "ENERY",
     "FZLGY",
@@ -9,6 +10,7 @@
     "MOBTL",
     "MPARK",
     "ONCSM",
+    "PGSUS",
     "THYAO",
     "VEYAS"
   ],
@@ -656,7 +658,10 @@
   },
   "gunici": {
     "tarih": "2026-12-10",
-    "g": []
+    "g": [
+      "352566159b1909c1",
+      "6784710863cbf156"
+    ]
   },
   "sabah_tarih": "2026-12-10"
 }
