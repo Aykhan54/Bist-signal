@@ -5,12 +5,10 @@
     "BLUME",
     "CELHA",
     "ENERY",
-    "ENTRA",
     "FZLGY",
     "HKTM",
     "INFO",
     "MOBTL",
-    "ONCSM",
     "PGSUS",
     "THYAO",
     "VEYAS"
@@ -651,7 +649,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1710028,
+  "kap_son": 1710105,
   "tk_gonderilen": {
     "tarih": "2026-12-10",
     "kodlar": []
