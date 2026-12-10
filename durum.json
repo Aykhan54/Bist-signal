@@ -2,14 +2,15 @@
   "al": [
     "AHGAZ",
     "ARFYE",
+    "BRSAN",
+    "CCOLA",
     "CELHA",
     "ENERY",
     "FZLGY",
     "HKTM",
+    "INFO",
     "MOBTL",
-    "MPARK",
     "ONCSM",
-    "PGSUS",
     "THYAO",
     "VEYAS"
   ],
@@ -632,7 +633,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1709960,
+  "kap_son": 1709988,
   "tk_gonderilen": {
     "tarih": "2026-12-10",
     "kodlar": []
