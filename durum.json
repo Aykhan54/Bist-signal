@@ -4,12 +4,11 @@
     "ARFYE",
     "CELHA",
     "ENERY",
+    "ENTRA",
     "FZLGY",
     "HKTM",
-    "INFO",
     "MOBTL",
     "MPARK",
-    "ONCSM",
     "THYAO",
     "VEYAS"
   ],
@@ -632,7 +631,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1709770,
+  "kap_son": 1709831,
   "tk_gonderilen": {
     "tarih": "2026-12-10",
     "kodlar": []
