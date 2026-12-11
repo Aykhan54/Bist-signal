@@ -1,13 +1,12 @@
 {
   "al": [
     "AHGAZ",
+    "CELHA",
     "EGEGY",
     "ENERY",
-    "ENTRA",
     "FZLGY",
     "HKTM",
     "MOBTL",
-    "MPARK",
     "TOASO",
     "VEYAS"
   ],
@@ -631,7 +630,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1710516,
+  "kap_son": 1710532,
   "tk_gonderilen": {
     "tarih": "2026-12-11",
     "kodlar": []
