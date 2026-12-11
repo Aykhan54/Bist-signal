@@ -1,10 +1,10 @@
 {
   "al": [
     "AHGAZ",
+    "AKENR",
     "CELHA",
     "EGEGY",
     "ENERY",
-    "ENTRA",
     "FZLGY",
     "HKTM",
     "MOBTL",
@@ -658,7 +658,11 @@
   },
   "gunici": {
     "tarih": "2026-12-11",
-    "g": []
+    "g": [
+      "1673b07613db46f4",
+      "209b310dee64caea",
+      "864597df948a890d"
+    ]
   },
   "sabah_tarih": "2026-12-11"
 }
