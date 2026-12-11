@@ -12,6 +12,7 @@
     "MPARK",
     "ONCSM",
     "PGSUS",
+    "RTALB",
     "TOASO",
     "VEYAS"
   ],
@@ -662,8 +663,12 @@
     "tarih": "2026-12-11",
     "g": [
       "1673b07613db46f4",
+      "1d1b751f77d346db",
       "209b310dee64caea",
-      "864597df948a890d"
+      "6dd52b18503fa098",
+      "864597df948a890d",
+      "cccb25c409a7f92b",
+      "ce6ae3005f437423"
     ]
   },
   "sabah_tarih": "2026-12-11"
