@@ -3,12 +3,11 @@
     "AHGAZ",
     "ARFYE",
     "BIGEN",
-    "BRSAN",
     "EGEGY",
     "ENERY",
+    "ENTRA",
     "FZLGY",
     "HKTM",
-    "HUNER",
     "ONCSM",
     "PGSUS",
     "QUICK",
@@ -639,7 +638,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1710792,
+  "kap_son": 1710929,
   "tk_gonderilen": {
     "tarih": "2026-12-14",
     "kodlar": []
