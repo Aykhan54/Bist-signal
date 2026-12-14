@@ -3,6 +3,7 @@
     "AHGAZ",
     "BIGEN",
     "BRSAN",
+    "BTCIM",
     "EGEGY",
     "ENERY",
     "ENTRA",
@@ -12,7 +13,8 @@
     "PGSUS",
     "QUICK",
     "THYAO",
-    "TOASO"
+    "TOASO",
+    "VEYAS"
   ],
   "son": {
     "A1CAP": "SAT",
