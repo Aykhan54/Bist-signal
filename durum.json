@@ -8,14 +8,14 @@
     "CELHA",
     "EGEGY",
     "ENERY",
-    "ENTRA",
     "FZLGY",
     "HKTM",
     "ONCSM",
     "PGSUS",
     "QUICK",
     "THYAO",
-    "TOASO"
+    "TOASO",
+    "VEYAS"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -655,7 +655,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1711226,
+  "kap_son": 1711307,
   "tk_gonderilen": {
     "tarih": "2026-12-14",
     "kodlar": []
