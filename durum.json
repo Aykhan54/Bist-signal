@@ -5,10 +5,11 @@
     "CELHA",
     "EGEGY",
     "ENERY",
+    "ENTRA",
     "FZLGY",
     "HKTM",
     "MOBTL",
-    "TAVHL",
+    "MPARK",
     "TOASO",
     "VEYAS"
   ],
@@ -634,9 +635,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1710727,
+  "kap_son": 1710792,
   "tk_gonderilen": {
-    "tarih": "2026-12-12",
+    "tarih": "2026-12-14",
     "kodlar": []
   },
   "mom_ay": {
@@ -658,8 +659,8 @@
     ]
   },
   "gunici": {
-    "tarih": "2026-12-12",
+    "tarih": "2026-12-14",
     "g": []
   },
-  "sabah_tarih": "2026-12-11"
+  "sabah_tarih": "2026-12-14"
 }
