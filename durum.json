@@ -15,8 +15,7 @@
     "PGSUS",
     "QUICK",
     "THYAO",
-    "TOASO",
-    "VEYAS"
+    "TOASO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -640,7 +639,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1711083,
+  "kap_son": 1711107,
   "tk_gonderilen": {
     "tarih": "2026-12-14",
     "kodlar": []
