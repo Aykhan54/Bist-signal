@@ -4,13 +4,14 @@
     "BLUME",
     "BRSAN",
     "BTCIM",
+    "CCOLA",
     "CELHA",
     "EGEGY",
     "ENERY",
+    "ENTRA",
     "FZLGY",
     "HKTM",
     "PGSUS",
-    "RTALB",
     "THYAO",
     "TOASO"
   ],
@@ -661,7 +662,10 @@
   },
   "gunici": {
     "tarih": "2026-12-15",
-    "g": []
+    "g": [
+      "63365da5230eb9eb",
+      "6cfd8a19606949b0"
+    ]
   },
   "sabah_tarih": "2026-12-15"
 }
