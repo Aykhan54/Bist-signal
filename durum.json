@@ -6,9 +6,10 @@
     "BTCIM",
     "EGEGY",
     "ENERY",
-    "ENTRA",
     "HKTM",
+    "ORZAX",
     "PGSUS",
+    "QUICK",
     "TAVHL",
     "THYAO",
     "TOASO"
@@ -246,7 +247,7 @@
     "ONCSM": "AL",
     "ONRYT": "SAT",
     "ORGE": "SAT",
-    "ORZAX": "SAT",
+    "ORZAX": "AL",
     "OTKAR": "SAT",
     "OYAKC": "SAT",
     "OZATD": "SAT",
@@ -380,6 +381,11 @@
     "FRIGO": {
       "sinyal": "SAT",
       "onceki": "AL",
+      "tarih": "2026-12-15"
+    },
+    "ORZAX": {
+      "sinyal": "AL",
+      "onceki": "SAT",
       "tarih": "2026-12-15"
     },
     "QUAGR": {
