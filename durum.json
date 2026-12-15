@@ -8,6 +8,7 @@
     "CELHA",
     "EGEGY",
     "ENERY",
+    "ENTRA",
     "FZLGY",
     "HKTM",
     "ONCSM",
@@ -639,9 +640,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1711340,
+  "kap_son": 1711375,
   "tk_gonderilen": {
-    "tarih": "2026-12-14",
+    "tarih": "2026-12-15",
     "kodlar": []
   },
   "mom_ay": {
@@ -663,8 +664,8 @@
     ]
   },
   "gunici": {
-    "tarih": "2026-12-14",
+    "tarih": "2026-12-15",
     "g": []
   },
-  "sabah_tarih": "2026-12-14"
+  "sabah_tarih": "2026-12-15"
 }
