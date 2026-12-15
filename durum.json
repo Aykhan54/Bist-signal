@@ -4,9 +4,9 @@
     "BRSAN",
     "BTCIM",
     "CCOLA",
-    "CELHA",
     "EGEGY",
     "ENERY",
+    "ENTRA",
     "FZLGY",
     "HKTM",
     "PGSUS",
@@ -635,7 +635,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1711634,
+  "kap_son": 1711639,
   "tk_gonderilen": {
     "tarih": "2026-12-15",
     "kodlar": []
