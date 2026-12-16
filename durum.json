@@ -6,9 +6,7 @@
     "BTCIM",
     "EGEGY",
     "ENERY",
-    "ENTRA",
     "HKTM",
-    "ORZAX",
     "PGSUS",
     "QUICK",
     "THYAO",
@@ -636,9 +634,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1712001,
+  "kap_son": 1712038,
   "tk_gonderilen": {
-    "tarih": "2026-12-15",
+    "tarih": "2026-12-16",
     "kodlar": []
   },
   "mom_ay": {
@@ -660,11 +658,8 @@
     ]
   },
   "gunici": {
-    "tarih": "2026-12-15",
-    "g": [
-      "63365da5230eb9eb",
-      "6cfd8a19606949b0"
-    ]
+    "tarih": "2026-12-16",
+    "g": []
   },
-  "sabah_tarih": "2026-12-15"
+  "sabah_tarih": "2026-12-16"
 }
