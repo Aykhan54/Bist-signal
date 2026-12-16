@@ -3,14 +3,12 @@
     "AHGAZ",
     "BLUME",
     "BRSAN",
-    "BTCIM",
     "EGEGY",
     "ENERY",
     "HKTM",
-    "HRKET",
+    "IZENR",
     "IZMDC",
     "PGSUS",
-    "QUICK",
     "SANFM",
     "THYAO",
     "TOASO"
@@ -662,7 +660,11 @@
   },
   "gunici": {
     "tarih": "2026-12-16",
-    "g": []
+    "g": [
+      "ae85308b4793d08d",
+      "ba365cab5fc430e3",
+      "fc52014b2d1f7c36"
+    ]
   },
   "sabah_tarih": "2026-12-16"
 }
