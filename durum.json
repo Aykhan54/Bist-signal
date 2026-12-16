@@ -1,10 +1,8 @@
 {
   "al": [
     "AHGAZ",
-    "BALSU",
     "BLUME",
     "BRSAN",
-    "BTCIM",
     "EGEGY",
     "ENERY",
     "HKTM",
@@ -635,7 +633,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1712081,
+  "kap_son": 1712208,
   "tk_gonderilen": {
     "tarih": "2026-12-16",
     "kodlar": []
