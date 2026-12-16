@@ -1,7 +1,7 @@
 {
   "al": [
     "AHGAZ",
-    "BLUME",
+    "BALSU",
     "BRSAN",
     "EGEGY",
     "ENERY",
@@ -659,8 +659,11 @@
   "gunici": {
     "tarih": "2026-12-16",
     "g": [
+      "64a6d2424552007b",
+      "707afba4ce281d91",
       "ae85308b4793d08d",
       "ba365cab5fc430e3",
+      "faaa752db10b8f74",
       "fc52014b2d1f7c36"
     ]
   },
