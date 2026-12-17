@@ -1,9 +1,9 @@
 {
   "al": [
     "AHGAZ",
-    "BALSU",
     "BRSAN",
     "CCOLA",
+    "CELHA",
     "EGEGY",
     "ENERY",
     "ENTRA",
@@ -637,7 +637,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1712991,
+  "kap_son": 1713002,
   "tk_gonderilen": {
     "tarih": "2026-12-17",
     "kodlar": []
