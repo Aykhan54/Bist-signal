@@ -8,7 +8,6 @@
     "EGEGY",
     "ENERY",
     "ENTRA",
-    "HKTM",
     "PGSUS",
     "SANFM",
     "THYAO",
@@ -355,7 +354,7 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-16",
+  "ozet_tarih": "2026-12-17",
   "hafta_tarih": "2026-12-11",
   "karar_kirilim_g": [
     "067cadbbe044ae48",
@@ -375,28 +374,7 @@
     "bf66dd174394122b"
   ],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "ALARK": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-17"
-    },
-    "ARFYE": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-17"
-    },
-    "ONCSM": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-17"
-    },
-    "QUICK": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-17"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -660,7 +638,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1713350,
+  "kap_son": 1713377,
   "tk_gonderilen": {
     "tarih": "2026-12-17",
     "kodlar": []
