@@ -6,7 +6,6 @@
     "EGEGY",
     "ENERY",
     "HKTM",
-    "IZMDC",
     "PGSUS",
     "SANFM",
     "THYAO",
@@ -636,9 +635,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1712827,
+  "kap_son": 1712886,
   "tk_gonderilen": {
-    "tarih": "2026-12-16",
+    "tarih": "2026-12-17",
     "kodlar": []
   },
   "mom_ay": {
@@ -660,15 +659,8 @@
     ]
   },
   "gunici": {
-    "tarih": "2026-12-16",
-    "g": [
-      "64a6d2424552007b",
-      "707afba4ce281d91",
-      "ae85308b4793d08d",
-      "ba365cab5fc430e3",
-      "faaa752db10b8f74",
-      "fc52014b2d1f7c36"
-    ]
+    "tarih": "2026-12-17",
+    "g": []
   },
-  "sabah_tarih": "2026-12-16"
+  "sabah_tarih": "2026-12-17"
 }
