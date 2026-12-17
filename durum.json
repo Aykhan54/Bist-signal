@@ -7,9 +7,7 @@
     "EGEGY",
     "ENERY",
     "ENTRA",
-    "HDFGS",
     "HKTM",
-    "HRKET",
     "PGSUS",
     "SANFM",
     "THYAO",
@@ -639,7 +637,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1712886,
+  "kap_son": 1712991,
   "tk_gonderilen": {
     "tarih": "2026-12-17",
     "kodlar": []
