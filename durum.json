@@ -4,6 +4,7 @@
     "BRSAN",
     "BTCIM",
     "CCOLA",
+    "CELHA",
     "EGEGY",
     "ENERY",
     "ENTRA",
@@ -662,7 +663,10 @@
   },
   "gunici": {
     "tarih": "2026-12-17",
-    "g": []
+    "g": [
+      "3d69c69d154e3e4a",
+      "a2a74211e5ea2864"
+    ]
   },
   "sabah_tarih": "2026-12-17"
 }
