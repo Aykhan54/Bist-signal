@@ -3,11 +3,13 @@
     "AHGAZ",
     "ALARK",
     "BRSAN",
+    "BTCIM",
     "CELHA",
     "DMRGD",
     "ENERY",
     "ENTRA",
     "HRKET",
+    "LILAK",
     "PGSUS",
     "SANFM",
     "THYAO",
@@ -638,7 +640,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1713603,
+  "kap_son": 1713695,
   "tk_gonderilen": {
     "tarih": "2026-12-18",
     "kodlar": []
