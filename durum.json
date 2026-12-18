@@ -4,10 +4,11 @@
     "ALARK",
     "BRSAN",
     "CELHA",
+    "DMRGD",
     "ENERY",
     "ENTRA",
+    "HRKET",
     "PGSUS",
-    "PKART",
     "SANFM",
     "THYAO",
     "TOASO",
@@ -662,7 +663,10 @@
   },
   "gunici": {
     "tarih": "2026-12-18",
-    "g": []
+    "g": [
+      "0978d7f2c78c1d17",
+      "adc9e15efe6bbbb1"
+    ]
   },
   "sabah_tarih": "2026-12-18"
 }
