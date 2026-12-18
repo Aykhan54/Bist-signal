@@ -2,10 +2,9 @@
   "al": [
     "ALARK",
     "BRSAN",
-    "CCOLA",
+    "BTCIM",
     "ENTRA",
     "HRKET",
-    "LILAK",
     "PGSUS",
     "SANFM",
     "THYAO",
@@ -87,7 +86,7 @@
     "CEMZY": "SAT",
     "CGCAM": "SAT",
     "CIMSA": "SAT",
-    "CITAS": "AL",
+    "CITAS": "SAT",
     "CRDFA": "SAT",
     "CRFSA": "SAT",
     "CVKMD": "SAT",
@@ -115,7 +114,7 @@
     "EMKEL": "SAT",
     "EMPAE": "SAT",
     "ENDAE": "SAT",
-    "ENERY": "AL",
+    "ENERY": "SAT",
     "ENJSA": "SAT",
     "ENKAI": "SAT",
     "ENPRA": "SAT",
@@ -378,9 +377,19 @@
       "onceki": "AL",
       "tarih": "2026-12-18"
     },
+    "CITAS": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-18"
+    },
     "DMRGD": {
       "sinyal": "AL",
       "onceki": "SAT",
+      "tarih": "2026-12-18"
+    },
+    "ENERY": {
+      "sinyal": "SAT",
+      "onceki": "AL",
       "tarih": "2026-12-18"
     },
     "HRKET": {
@@ -662,7 +671,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1713795,
+  "kap_son": 1713844,
   "tk_gonderilen": {
     "tarih": "2026-12-18",
     "kodlar": []
