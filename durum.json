@@ -6,9 +6,9 @@
     "EGEGY",
     "ENTRA",
     "GARAN",
-    "HKTM",
     "HRKET",
     "MANAS",
+    "METEN",
     "MPARK",
     "NETGL",
     "PGSUS",
@@ -229,7 +229,7 @@
     "MCARD": "SAT",
     "MEGMT": "SAT",
     "MERCN": "SAT",
-    "METEN": "SAT",
+    "METEN": "AL",
     "METRO": "SAT",
     "MEYSU": "SAT",
     "MGROS": "SAT",
@@ -389,6 +389,11 @@
       "tarih": "2026-12-21"
     },
     "MANAS": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-21"
+    },
+    "METEN": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-21"
