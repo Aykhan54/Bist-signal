@@ -4,13 +4,9 @@
     "BIGEN",
     "BRSAN",
     "EGEGY",
-    "ENTRA",
-    "GARAN",
     "HRKET",
     "MANAS",
-    "METEN",
     "MOBTL",
-    "MPARK",
     "NETGL",
     "PGSUS",
     "RTALB",
@@ -140,7 +136,7 @@
     "FRMPL": "SAT",
     "FROTO": "SAT",
     "FZLGY": "SAT",
-    "GARAN": "AL",
+    "GARAN": "SAT",
     "GENIL": "SAT",
     "GENKM": "SAT",
     "GEREL": "SAT",
@@ -230,7 +226,7 @@
     "MCARD": "SAT",
     "MEGMT": "SAT",
     "MERCN": "SAT",
-    "METEN": "AL",
+    "METEN": "SAT",
     "METRO": "SAT",
     "MEYSU": "SAT",
     "MGROS": "SAT",
@@ -358,7 +354,7 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-18",
+  "ozet_tarih": "2026-12-21",
   "hafta_tarih": "2026-12-18",
   "karar_kirilim_g": [
     "067cadbbe044ae48",
@@ -378,43 +374,7 @@
     "bf66dd174394122b"
   ],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "GARAN": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-21"
-    },
-    "IZMDC": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-21"
-    },
-    "MANAS": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-21"
-    },
-    "METEN": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-21"
-    },
-    "MOBTL": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-21"
-    },
-    "NETGL": {
-      "sinyal": "AL",
-      "onceki": "NÖTR",
-      "tarih": "2026-12-21"
-    },
-    "RTALB": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-21"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -678,7 +638,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1714536,
+  "kap_son": 1714556,
   "tk_gonderilen": {
     "tarih": "2026-12-21",
     "kodlar": []
