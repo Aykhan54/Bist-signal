@@ -2,18 +2,15 @@
   "al": [
     "ALARK",
     "BRSAN",
-    "CCOLA",
     "ENTRA",
     "GARAN",
     "HKTM",
     "HRKET",
-    "INFO",
     "MANAS",
     "NETGL",
     "PGSUS",
     "RTALB",
     "SANFM",
-    "TAVHL",
     "THYAO",
     "TOASO"
   ],
@@ -641,7 +638,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1714082,
+  "kap_son": 1714088,
   "tk_gonderilen": {
     "tarih": "2026-12-21",
     "kodlar": []
