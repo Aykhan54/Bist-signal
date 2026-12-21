@@ -5,6 +5,8 @@
     "BRSAN",
     "EGEGY",
     "ENTRA",
+    "GARAN",
+    "HKTM",
     "HRKET",
     "INFO",
     "MANAS",
@@ -640,7 +642,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1714375,
+  "kap_son": 1714406,
   "tk_gonderilen": {
     "tarih": "2026-12-21",
     "kodlar": []
