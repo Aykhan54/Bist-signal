@@ -5,6 +5,8 @@
     "BIGEN",
     "BIMAS",
     "BRSAN",
+    "EGEGY",
+    "ENTRA",
     "HRKET",
     "NETGL",
     "PGSUS",
@@ -637,7 +639,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1714999,
+  "kap_son": 1715230,
   "tk_gonderilen": {
     "tarih": "2026-12-22",
     "kodlar": []
