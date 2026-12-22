@@ -4,9 +4,13 @@
     "BIGEN",
     "BRSAN",
     "EGEGY",
+    "ENTRA",
+    "GARAN",
     "HRKET",
     "MANAS",
+    "METEN",
     "MOBTL",
+    "MPARK",
     "NETGL",
     "PGSUS",
     "RTALB",
@@ -638,9 +642,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1714577,
+  "kap_son": 1714642,
   "tk_gonderilen": {
-    "tarih": "2026-12-21",
+    "tarih": "2026-12-22",
     "kodlar": []
   },
   "mom_ay": {
@@ -662,8 +666,8 @@
     ]
   },
   "gunici": {
-    "tarih": "2026-12-21",
+    "tarih": "2026-12-22",
     "g": []
   },
-  "sabah_tarih": "2026-12-21"
+  "sabah_tarih": "2026-12-22"
 }
