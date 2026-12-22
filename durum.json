@@ -2,11 +2,9 @@
   "al": [
     "AHGAZ",
     "ALARK",
-    "BIGEN",
     "BIMAS",
     "BRSAN",
     "EGEGY",
-    "ENTRA",
     "GARAN",
     "HRKET",
     "MANAS",
@@ -641,7 +639,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1714927,
+  "kap_son": 1714958,
   "tk_gonderilen": {
     "tarih": "2026-12-22",
     "kodlar": []
@@ -666,7 +664,9 @@
   },
   "gunici": {
     "tarih": "2026-12-22",
-    "g": []
+    "g": [
+      "59559e0403e4cbe4"
+    ]
   },
   "sabah_tarih": "2026-12-22"
 }
