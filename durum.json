@@ -5,13 +5,13 @@
     "BIMAS",
     "BRSAN",
     "ENTRA",
-    "GARAN",
     "NETGL",
     "PGSUS",
     "RTALB",
     "SANFM",
     "THYAO",
-    "TOASO"
+    "TOASO",
+    "TTRAK"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -637,7 +637,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1715810,
+  "kap_son": 1715834,
   "tk_gonderilen": {
     "tarih": "2026-12-23",
     "kodlar": []
@@ -662,7 +662,9 @@
   },
   "gunici": {
     "tarih": "2026-12-23",
-    "g": []
+    "g": [
+      "59559e0403e4cbe4"
+    ]
   },
   "sabah_tarih": "2026-12-23"
 }
