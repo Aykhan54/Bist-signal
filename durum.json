@@ -2,8 +2,6 @@
   "al": [
     "ASELS",
     "BIMAS",
-    "BRSAN",
-    "EFOR",
     "ENTRA",
     "NETGL",
     "PGSUS",
@@ -104,7 +102,7 @@
     "ECOGR": "SAT",
     "ECZYT": "SAT",
     "EDATA": "SAT",
-    "EFOR": "AL",
+    "EFOR": "SAT",
     "EGEEN": "SAT",
     "EGEGY": "AL",
     "EGEPO": "SAT",
@@ -229,7 +227,7 @@
     "MEYSU": "SAT",
     "MGROS": "SAT",
     "MIATK": "SAT",
-    "MOBTL": "SAT",
+    "MOBTL": "AL",
     "MOGAN": "SAT",
     "MOPAS": "SAT",
     "MPARK": "AL",
@@ -352,7 +350,7 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-22",
+  "ozet_tarih": "2026-12-23",
   "hafta_tarih": "2026-12-18",
   "karar_kirilim_g": [
     "067cadbbe044ae48",
@@ -372,28 +370,7 @@
     "bf66dd174394122b"
   ],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "ASELS": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-23"
-    },
-    "EFOR": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-23"
-    },
-    "INFO": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-23"
-    },
-    "MOBTL": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-23"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -657,7 +634,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1716111,
+  "kap_son": 1716168,
   "tk_gonderilen": {
     "tarih": "2026-12-23",
     "kodlar": []
