@@ -1,11 +1,11 @@
 {
   "al": [
-    "AKSUE",
     "ALARK",
     "ASELS",
     "BIMAS",
     "BRSAN",
     "ENTRA",
+    "GARAN",
     "NETGL",
     "PGSUS",
     "RTALB",
@@ -637,7 +637,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1715805,
+  "kap_son": 1715810,
   "tk_gonderilen": {
     "tarih": "2026-12-23",
     "kodlar": []
