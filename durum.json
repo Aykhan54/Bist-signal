@@ -2,7 +2,6 @@
   "al": [
     "ASELS",
     "BIMAS",
-    "BRSAN",
     "ENTRA",
     "NETGL",
     "PGSUS",
@@ -672,7 +671,8 @@
   "gunici": {
     "tarih": "2026-12-23",
     "g": [
-      "59559e0403e4cbe4"
+      "59559e0403e4cbe4",
+      "897f6a6910c1417d"
     ]
   },
   "sabah_tarih": "2026-12-23"
