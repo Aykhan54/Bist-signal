@@ -47,7 +47,7 @@
     "ARFYE": "SAT",
     "ARMGD": "SAT",
     "ARSAN": "SAT",
-    "ASELS": "SAT",
+    "ASELS": "AL",
     "ASTOR": "SAT",
     "ATATP": "SAT",
     "ATATR": "SAT",
@@ -169,7 +169,7 @@
     "IHAAS": "SAT",
     "IHLAS": "SAT",
     "INDES": "SAT",
-    "INFO": "AL",
+    "INFO": "SAT",
     "INTET": "SAT",
     "ISCTR": "SAT",
     "ISDMR": "SAT",
@@ -371,7 +371,18 @@
     "bf66dd174394122b"
   ],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "ASELS": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-23"
+    },
+    "INFO": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-23"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -635,7 +646,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1715903,
+  "kap_son": 1715991,
   "tk_gonderilen": {
     "tarih": "2026-12-23",
     "kodlar": []
