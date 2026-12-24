@@ -14,7 +14,6 @@
     "TGSAS",
     "THYAO",
     "TOASO",
-    "TTRAK",
     "VEYAS"
   ],
   "son": {
@@ -237,7 +236,7 @@
     "MOBTL": "AL",
     "MOGAN": "SAT",
     "MOPAS": "SAT",
-    "MPARK": "AL",
+    "MPARK": "SAT",
     "MRGYO": "SAT",
     "MRSHL": "SAT",
     "NETCD": "SAT",
@@ -320,7 +319,7 @@
     "TSKB": "SAT",
     "TSPOR": "SAT",
     "TTKOM": "SAT",
-    "TTRAK": "AL",
+    "TTRAK": "SAT",
     "TUKAS": "SAT",
     "TUPRS": "SAT",
     "TUREX": "SAT",
@@ -357,7 +356,7 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-23",
+  "ozet_tarih": "2026-12-24",
   "hafta_tarih": "2026-12-18",
   "karar_kirilim_g": [
     "067cadbbe044ae48",
@@ -377,38 +376,7 @@
     "bf66dd174394122b"
   ],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "AKSUE": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-24"
-    },
-    "ENERY": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-24"
-    },
-    "GARAN": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-24"
-    },
-    "QUICK": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-24"
-    },
-    "TGSAS": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-24"
-    },
-    "TTRAK": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-24"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -425,7 +393,7 @@
     "AKSA": "SAT",
     "AKSEN": "SAT",
     "AKSUE": "SAT",
-    "ALARK": "SAT",
+    "ALARK": "AL",
     "ALBRK": "SAT",
     "ALCTL": "SAT",
     "ALGYO": "SAT",
@@ -672,7 +640,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1716855,
+  "kap_son": 1716885,
   "tk_gonderilen": {
     "tarih": "2026-12-24",
     "kodlar": []
