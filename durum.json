@@ -6,10 +6,12 @@
     "EGEGY",
     "ENERY",
     "ENTRA",
+    "GARAN",
     "NETGL",
     "PGSUS",
     "QUICK",
     "RTALB",
+    "TGSAS",
     "THYAO",
     "TOASO",
     "TTRAK",
@@ -303,7 +305,7 @@
     "TCKRC": "SAT",
     "TEHOL": "SAT",
     "TERA": "SAT",
-    "TGSAS": "SAT",
+    "TGSAS": "AL",
     "THYAO": "AL",
     "TKFEN": "SAT",
     "TKNKA": "SAT",
@@ -392,6 +394,11 @@
       "tarih": "2026-12-24"
     },
     "QUICK": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-24"
+    },
+    "TGSAS": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-24"
@@ -665,7 +672,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1716833,
+  "kap_son": 1716855,
   "tk_gonderilen": {
     "tarih": "2026-12-24",
     "kodlar": []
