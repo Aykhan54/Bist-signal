@@ -3,10 +3,11 @@
     "AKSUE",
     "ASELS",
     "BIMAS",
-    "BRSAN",
+    "EFOR",
     "EGEGY",
     "ENERY",
     "ENTRA",
+    "GARAN",
     "MOBTL",
     "NETGL",
     "PGSUS",
@@ -640,7 +641,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1716519,
+  "kap_son": 1716530,
   "tk_gonderilen": {
     "tarih": "2026-12-24",
     "kodlar": []
