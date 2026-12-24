@@ -90,8 +90,8 @@
       "giris_fiyat": 44.34,
       "stop": 39.34,
       "durum": "açık",
-      "guncel": 49.08,
-      "anlik": 10.7,
+      "guncel": 49.04,
+      "anlik": 10.6,
       "tepe": 49.18
     },
     {
@@ -156,8 +156,8 @@
       "giris_fiyat": 429.0,
       "stop": 343.2,
       "durum": "açık",
-      "guncel": 393.0,
-      "anlik": -8.4,
+      "guncel": 394.0,
+      "anlik": -8.2,
       "tepe": 429.0
     }
   ]
