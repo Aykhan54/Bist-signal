@@ -7,13 +7,11 @@
     "ENERY",
     "ENTRA",
     "NETGL",
-    "ORZAX",
     "PGSUS",
     "QUICK",
     "RTALB",
     "THYAO",
     "TOASO",
-    "TTRAK",
     "VEYAS"
   ],
   "son": {
@@ -640,7 +638,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1716619,
+  "kap_son": 1716633,
   "tk_gonderilen": {
     "tarih": "2026-12-24",
     "kodlar": []
