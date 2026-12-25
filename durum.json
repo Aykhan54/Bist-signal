@@ -1,7 +1,9 @@
 {
   "al": [
+    "ALARK",
     "ASELS",
     "BIMAS",
+    "BRSAN",
     "DMRGD",
     "EGEGY",
     "ENERY",
@@ -640,7 +642,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1717366,
+  "kap_son": 1717377,
   "tk_gonderilen": {
     "tarih": "2026-12-25",
     "kodlar": []
