@@ -15,6 +15,7 @@
     "SANFM",
     "THYAO",
     "TOASO",
+    "ULUUN",
     "VEYAS"
   ],
   "son": {
@@ -328,7 +329,7 @@
     "UCAYM": "SAT",
     "ULKER": "SAT",
     "ULUSE": "SAT",
-    "ULUUN": "SAT",
+    "ULUUN": "AL",
     "USAK": "SAT",
     "VAKBN": "SAT",
     "VAKFA": "SAT",
@@ -379,6 +380,11 @@
   "alarm_tetik": [],
   "on_sinyal": {
     "DMRGD": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-25"
+    },
+    "ULUUN": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-25"
@@ -647,7 +653,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1717377,
+  "kap_son": 1717405,
   "tk_gonderilen": {
     "tarih": "2026-12-25",
     "kodlar": []
