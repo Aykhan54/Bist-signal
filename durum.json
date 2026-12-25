@@ -3,17 +3,19 @@
     "ALARK",
     "ASELS",
     "BIMAS",
+    "BRSAN",
     "DMRGD",
     "EGEGY",
     "ENERY",
     "ENTRA",
+    "GARAN",
     "NETGL",
     "PGSUS",
     "QUICK",
     "RTALB",
-    "SANFM",
     "THYAO",
     "TOASO",
+    "ULUUN",
     "VEYAS"
   ],
   "son": {
@@ -640,7 +642,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1717199,
+  "kap_son": 1717255,
   "tk_gonderilen": {
     "tarih": "2026-12-25",
     "kodlar": []
