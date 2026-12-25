@@ -6,6 +6,7 @@
     "ASELS",
     "BIMAS",
     "BRSAN",
+    "CELHA",
     "DMRGD",
     "EGEGY",
     "ENERY",
@@ -91,7 +92,7 @@
     "BVSAN": "SAT",
     "CANTE": "SAT",
     "CATES": "SAT",
-    "CCOLA": "AL",
+    "CCOLA": "SAT",
     "CELHA": "AL",
     "CEMZY": "SAT",
     "CGCAM": "SAT",
@@ -361,8 +362,8 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-24",
-  "hafta_tarih": "2026-12-18",
+  "ozet_tarih": "2026-12-25",
+  "hafta_tarih": "2026-12-25",
   "karar_kirilim_g": [
     "067cadbbe044ae48",
     "1806677e3ae8afae",
@@ -381,28 +382,7 @@
     "bf66dd174394122b"
   ],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "ALTNY": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-25"
-    },
-    "DMRGD": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-25"
-    },
-    "MPARK": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-25"
-    },
-    "ULUUN": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-25"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -666,7 +646,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1717443,
+  "kap_son": 1717459,
   "tk_gonderilen": {
     "tarih": "2026-12-25",
     "kodlar": []
