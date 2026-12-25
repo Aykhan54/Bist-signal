@@ -88,11 +88,11 @@
       "kod": "AHGAZ",
       "giris_tarih": "2026-09-25",
       "giris_fiyat": 44.34,
-      "stop": 39.79,
+      "stop": 39.81,
       "durum": "açık",
-      "guncel": 49.74,
+      "guncel": 49.76,
       "anlik": 12.2,
-      "tepe": 49.74
+      "tepe": 49.76
     },
     {
       "kod": "ENERY",
@@ -156,8 +156,8 @@
       "giris_fiyat": 429.0,
       "stop": 343.2,
       "durum": "açık",
-      "guncel": 392.5,
-      "anlik": -8.5,
+      "guncel": 392.75,
+      "anlik": -8.4,
       "tepe": 429.0
     }
   ]
