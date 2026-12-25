@@ -14,6 +14,7 @@
     "TGSAS",
     "THYAO",
     "TOASO",
+    "TTRAK",
     "VEYAS"
   ],
   "son": {
@@ -640,9 +641,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1716934,
+  "kap_son": 1716963,
   "tk_gonderilen": {
-    "tarih": "2026-12-24",
+    "tarih": "2026-12-25",
     "kodlar": []
   },
   "mom_ay": {
@@ -664,11 +665,8 @@
     ]
   },
   "gunici": {
-    "tarih": "2026-12-24",
-    "g": [
-      "18fa30fb5f1de8ad",
-      "3c9c0472adbe96b5"
-    ]
+    "tarih": "2026-12-25",
+    "g": []
   },
-  "sabah_tarih": "2026-12-24"
+  "sabah_tarih": "2026-12-25"
 }
