@@ -1,11 +1,12 @@
 {
   "al": [
+    "AHGAZ",
+    "ALARK",
     "ASELS",
     "BIMAS",
     "BRSAN",
     "DMRGD",
     "DOHOL",
-    "EDATA",
     "EFOR",
     "ENERY",
     "KCAER",
@@ -681,7 +682,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1718141,
+  "kap_son": 1718184,
   "tk_gonderilen": {
     "tarih": "2026-12-28",
     "kodlar": []
