@@ -1,24 +1,19 @@
 {
   "al": [
-    "AKSUE",
     "ALARK",
-    "ALTNY",
     "ASELS",
     "BIMAS",
-    "BRSAN",
+    "BLUME",
+    "CELHA",
     "DMRGD",
-    "EGEGY",
+    "DOHOL",
+    "EFOR",
     "ENERY",
     "ENTRA",
-    "MPARK",
     "NETGL",
-    "PGSUS",
     "QUICK",
     "RTALB",
-    "SANFM",
-    "THYAO",
     "TOASO",
-    "ULUUN",
     "VEYAS"
   ],
   "son": {
@@ -645,7 +640,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1717566,
+  "kap_son": 1717593,
   "tk_gonderilen": {
     "tarih": "2026-12-28",
     "kodlar": []
