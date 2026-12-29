@@ -644,12 +644,10 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1718935,
+  "kap_son": 1719002,
   "tk_gonderilen": {
-    "tarih": "2026-12-29",
-    "kodlar": [
-      "TUPRS"
-    ]
+    "tarih": "2026-12-30",
+    "kodlar": []
   },
   "mom_ay": {
     "ay": "2026-12",
@@ -670,8 +668,8 @@
     ]
   },
   "gunici": {
-    "tarih": "2026-12-29",
+    "tarih": "2026-12-30",
     "g": []
   },
-  "sabah_tarih": "2026-12-28"
+  "sabah_tarih": "2026-12-30"
 }
