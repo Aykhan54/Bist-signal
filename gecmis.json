@@ -88,11 +88,11 @@
       "kod": "AHGAZ",
       "giris_tarih": "2026-09-25",
       "giris_fiyat": 44.34,
-      "stop": 40.48,
+      "stop": 40.76,
       "durum": "açık",
-      "guncel": 50.4,
-      "anlik": 13.7,
-      "tepe": 50.6
+      "guncel": 50.95,
+      "anlik": 14.9,
+      "tepe": 50.95
     },
     {
       "kod": "ENERY",
@@ -156,9 +156,23 @@
       "giris_fiyat": 429.0,
       "stop": 343.2,
       "durum": "açık",
-      "guncel": 389.0,
-      "anlik": -9.3,
+      "guncel": 408.75,
+      "anlik": -4.7,
       "tepe": 429.0
+    },
+    {
+      "kod": "TUPRS",
+      "giris_tarih": "2026-12-29",
+      "giris_fiyat": 361.0,
+      "stop": 288.8,
+      "tepe": 361.0,
+      "durum": "açık",
+      "guncel": 361.0,
+      "anlik": 0.0,
+      "sinyal_tarih": "2026-12-29",
+      "kural": "v3",
+      "piyasa": "normal",
+      "hacim": false
     }
   ]
 }

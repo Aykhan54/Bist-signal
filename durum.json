@@ -1,18 +1,23 @@
 {
   "al": [
+    "AHGAZ",
+    "ARFYE",
     "ASELS",
     "BIMAS",
+    "BLUME",
     "BRSAN",
     "DMRGD",
     "DOHOL",
     "EFOR",
     "ENERY",
-    "KCAER",
-    "MPARK",
+    "ENTRA",
     "NETGL",
+    "PGSUS",
     "QUICK",
     "RTALB",
+    "THYAO",
     "TOASO",
+    "TTRAK",
     "VEYAS"
   ],
   "son": {
@@ -48,7 +53,7 @@
     "ANSGR": "SAT",
     "ARCLK": "SAT",
     "ARDYZ": "SAT",
-    "ARFYE": "SAT",
+    "ARFYE": "AL",
     "ARMGD": "SAT",
     "ARSAN": "SAT",
     "ASELS": "AL",
@@ -70,7 +75,7 @@
     "BIOEN": "SAT",
     "BJKAS": "SAT",
     "BKRGY": "SAT",
-    "BLUME": "SAT",
+    "BLUME": "AL",
     "BMSTL": "SAT",
     "BOBET": "SAT",
     "BORLS": "SAT",
@@ -318,7 +323,7 @@
     "TSKB": "SAT",
     "TSPOR": "SAT",
     "TTKOM": "SAT",
-    "TTRAK": "SAT",
+    "TTRAK": "AL",
     "TUKAS": "SAT",
     "TUPRS": "SAT",
     "TUREX": "SAT",
@@ -355,7 +360,7 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-28",
+  "ozet_tarih": "2026-12-29",
   "hafta_tarih": "2026-12-25",
   "karar_kirilim_g": [
     "067cadbbe044ae48",
@@ -639,10 +644,12 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1718278,
+  "kap_son": 1718935,
   "tk_gonderilen": {
-    "tarih": "2026-12-28",
-    "kodlar": []
+    "tarih": "2026-12-29",
+    "kodlar": [
+      "TUPRS"
+    ]
   },
   "mom_ay": {
     "ay": "2026-12",
@@ -663,7 +670,7 @@
     ]
   },
   "gunici": {
-    "tarih": "2026-12-28",
+    "tarih": "2026-12-29",
     "g": []
   },
   "sabah_tarih": "2026-12-28"
