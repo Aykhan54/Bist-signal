@@ -4,23 +4,22 @@
     "AHGAZ",
     "AKSUE",
     "ALARK",
-    "ARFYE",
     "ASELS",
     "BIMAS",
     "BLUME",
-    "BRSAN",
     "CELHA",
-    "CITAS",
     "DMRGD",
     "DOHOL",
     "EFOR",
-    "EGEPO",
     "ENERY",
     "GARAN",
+    "INFO",
     "ISCTR",
+    "KLSER",
     "METEN",
     "NETGL",
     "ORZAX",
+    "PCILT",
     "PGSUS",
     "QUICK",
     "RTALB",
@@ -388,38 +387,7 @@
     "bf66dd174394122b"
   ],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "AAGYO": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    },
-    "CITAS": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    },
-    "EGEPO": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    },
-    "ISCTR": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    },
-    "METEN": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    },
-    "SELEC": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -683,12 +651,10 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719557,
+  "kap_son": 1719806,
   "tk_gonderilen": {
-    "tarih": "2026-12-30",
-    "kodlar": [
-      "THYAO"
-    ]
+    "tarih": "2026-12-31",
+    "kodlar": []
   },
   "mom_ay": {
     "ay": "2026-12",
@@ -709,10 +675,8 @@
     ]
   },
   "gunici": {
-    "tarih": "2026-12-30",
-    "g": [
-      "f326bc748b2ae4b8"
-    ]
+    "tarih": "2026-12-31",
+    "g": []
   },
-  "sabah_tarih": "2026-12-30"
+  "sabah_tarih": "2026-12-31"
 }

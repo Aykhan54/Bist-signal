@@ -156,8 +156,8 @@
       "giris_fiyat": 429.0,
       "stop": 343.2,
       "durum": "açık",
-      "guncel": 407.0,
-      "anlik": -5.1,
+      "guncel": 408.5,
+      "anlik": -4.8,
       "tepe": 429.0
     },
     {
@@ -167,8 +167,8 @@
       "stop": 288.8,
       "tepe": 361.0,
       "durum": "açık",
-      "guncel": 358.5,
-      "anlik": -0.7,
+      "guncel": 357.75,
+      "anlik": -0.9,
       "sinyal_tarih": "2026-12-29",
       "kural": "v3",
       "piyasa": "normal",
