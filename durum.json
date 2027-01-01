@@ -8,18 +8,18 @@
     "ASELS",
     "BIMAS",
     "BLUME",
+    "CITAS",
     "DMRGD",
     "DOHOL",
     "EFOR",
     "ENERY",
-    "ENTRA",
     "HATSN",
     "INFO",
     "ISCTR",
-    "ISDMR",
     "KLSER",
     "LILAK",
     "METEN",
+    "NETGL",
     "ORZAX",
     "PCILT",
     "PGSUS",
@@ -394,18 +394,7 @@
     "bf66dd174394122b"
   ],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "INFO": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2027-01-01"
-    },
-    "TUKAS": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2027-01-01"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -669,12 +658,10 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1720526,
+  "kap_son": 1720559,
   "tk_gonderilen": {
-    "tarih": "2027-01-01",
-    "kodlar": [
-      "CELHA"
-    ]
+    "tarih": "2027-01-02",
+    "kodlar": []
   },
   "mom_ay": {
     "ay": "2026-12",
@@ -695,7 +682,7 @@
     ]
   },
   "gunici": {
-    "tarih": "2027-01-01",
+    "tarih": "2027-01-02",
     "g": []
   },
   "sabah_tarih": "2027-01-01"
